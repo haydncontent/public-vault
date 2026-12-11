@@ -8,8 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/jackyzha0/quartz",
-      "Discord Community": "https://discord.gg/cRFFHYye7t",
+      "License (CC BY-NC-ND 4.0)": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
     },
   }),
 }
